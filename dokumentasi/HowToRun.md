@@ -151,4 +151,4 @@ npm start
 ## 9. Dokumentasi Video Demonstrasi
 
 Video demonstrasi penggunaan nyata aplikasi dapat diakses melalui berkas:
-- [DemoApps.md](file:///c:/SEMESTER%203/RekayasaPerangkatLunak/DemoApps.md) (Tautan Google Drive Demo Video)
+- [DemoApps.md](./DemoApps.md) (Tautan Google Drive Demo Video)

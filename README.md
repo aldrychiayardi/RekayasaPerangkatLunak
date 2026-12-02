@@ -14,10 +14,11 @@
 * **Demo Live Lokal:**
   * **Frontend Web App:** `http://localhost:3000`
   * **Backend REST API:** `http://localhost:4000` (Healthcheck: `http://localhost:4000/api/health`)
-* **Laporan Terkait:**
-  * [Laporan Uji Keamanan (SECURITY_REPORT.md)](file:///c:/SEMESTER%203/RekayasaPerangkatLunak/SECURITY_REPORT.md)
-  * [Panduan Log Aman & Penanganan Error (LOGGING_AND_ERROR_HANDLING.md)](file:///c:/SEMESTER%203/RekayasaPerangkatLunak/LOGGING_AND_ERROR_HANDLING.md)
-  * [Checklist Fitur MVP (checklist_mvp.md)](file:///c:/SEMESTER%203/RekayasaPerangkatLunak/checklist_mvp.md)
+* **Laporan & Dokumentasi Terkait:**
+  * [Panduan Menjalankan Aplikasi (HowToRun.md)](dokumentasi/HowToRun.md)
+  * [Laporan Uji Keamanan (SECURITY_REPORT.md)](dokumentasi/SECURITY_REPORT.md)
+  * [Panduan Log Aman & Penanganan Error (LOGGING_AND_ERROR_HANDLING.md)](dokumentasi/LOGGING_AND_ERROR_HANDLING.md)
+  * [Checklist Fitur MVP (checklist_mvp.md)](dokumentasi/checklist_mvp.md)
 
 ---
 
@@ -27,21 +28,29 @@ Aplikasi dibangun menggunakan pola arsitektur **Monorepo** yang memisahkan aplik
 
 ```text
 RekayasaPerangkatLunak/
+├── .github/
+│   └── pull_request_template.md # Template PR untuk standar verifikasi tugas
+├── dokumentasi/                  # Dokumentasi proyek, laporan keamanan, & checklist
+│   ├── checklist_mvp.md
+│   ├── DemoApps.md
+│   ├── HowToRun.md
+│   ├── LOGGING_AND_ERROR_HANDLING.md
+│   └── SECURITY_REPORT.md
 ├── frontend/                     # Aplikasi Web Klien (Next.js 15 App Router + Tailwind CSS)
 │   ├── src/
 │   │   ├── actions/             # Integrasi Server-Side Next.js dengan REST API
 │   │   ├── app/                 # Halaman rute publik dan portal dashboard
 │   │   ├── components/          # Komponen antarmuka (Label Thermal, Calculator, Scanner AWB)
 │   │   └── lib/                 # Utilitas helper, format tanggal, & manipulasi style
-│   ├── public/                  # Aset statis & logo
+│   ├── public/                  # Aset statis
+│   ├── eslint.config.mjs        # Konfigurasi ESLint khusus frontend
 │   └── package.json
-│
 ├── backend/                      # REST API Server (Express.js 5 + Prisma ORM + SQLite)
 │   ├── src/
 │   │   ├── routes/              # Routing REST API (/api/auth, /api/shipments, /api/rates)
 │   │   ├── services/            # Logika bisnis inti (Rates, Shipment, Tracking, Courier)
 │   │   ├── lib/                 # Prisma client, JWT, security middleware, & centralized error
-│   │   ├── test/                # Unit test Vitest (17 MVP tests + 11 Security tests)
+│   │   ├── test/                # Unit test Vitest
 │   │   ├── app.ts               # Inisialisasi Express, Helmet, CORS, & Rate Limiter
 │   │   └── server.ts            # Entrypoint HTTP listener
 │   ├── prisma/
@@ -49,9 +58,9 @@ RekayasaPerangkatLunak/
 │   │   ├── seed.ts              # Seeding akun demo, tarif rute Pontianak, dan sampel resi
 │   │   └── dev.db               # Basis data lokal SQLite
 │   └── package.json
-│
 ├── .env.example                 # Template konfigurasi variabel lingkungan
 ├── package.json                 # Konfigurasi workspace monorepo & script sentral
+├── vercel.json                  # Konfigurasi routing deployment monorepo Vercel
 └── README.md                    # Dokumentasi utama proyek
 ```
 
