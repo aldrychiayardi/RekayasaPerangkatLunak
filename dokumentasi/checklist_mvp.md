@@ -138,8 +138,8 @@ Hasil eksekusi `npm test` dari root workspace:
 
 Seluruh cakupan penyelesaian MVP telah terpenuhi secara menyeluruh:
 1. **Kode versi final**: Bersih, teruji, dan lulus seluruh linting serta kompilasi produksi.
-2. **Petunjuk instalasi fresh clone & deploy**: Tersedia komprehensif pada berkas [README.md](file:///c:/SEMESTER%203/RekayasaPerangkatLunak/README.md).
-3. **Laporan hasil uji keamanan**: Terdokumentasi lengkap pada [SECURITY_REPORT.md](file:///c:/SEMESTER%203/RekayasaPerangkatLunak/SECURITY_REPORT.md).
-4. **Panduan log aman & analisis error**: Terdokumentasi lengkap pada [LOGGING_AND_ERROR_HANDLING.md](file:///c:/SEMESTER%203/RekayasaPerangkatLunak/LOGGING_AND_ERROR_HANDLING.md).
+2. **Petunjuk instalasi fresh clone & deploy**: Tersedia komprehensif pada berkas [README.md](../README.md).
+3. **Laporan hasil uji keamanan**: Terdokumentasi lengkap pada [SECURITY_REPORT.md](./SECURITY_REPORT.md).
+4. **Panduan log aman & analisis error**: Terdokumentasi lengkap pada [LOGGING_AND_ERROR_HANDLING.md](./LOGGING_AND_ERROR_HANDLING.md).
 5. **Checklist seluruh fitur MVP & status pengujian**: Terdokumentasi lengkap pada berkas ini dengan status **31/31 PASSED**.
-6. **Demonstrasi aplikasi**: Tautan rekaman video demo tersedia di [DemoApps.md](file:///c:/SEMESTER%203/RekayasaPerangkatLunak/DemoApps.md).
+6. **Demonstrasi aplikasi**: Tautan rekaman video demo tersedia di [DemoApps.md](./DemoApps.md).

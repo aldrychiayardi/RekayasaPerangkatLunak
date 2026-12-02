@@ -57,7 +57,7 @@ Pengujian dilakukan menggunakan metode kombinasi *White-Box Testing*, *Static An
 
 ## 4. Matriks Hasil Unit Test Keamanan (Automated Security Tests)
 
-Pengujian otomatis keamanan diimplementasikan pada berkas [security.service.test.ts](file:///c:/SEMESTER%203/RekayasaPerangkatLunak/backend/src/test/security.service.test.ts). Seluruh skenario pengujian berhasil lulus:
+Pengujian otomatis keamanan diimplementasikan pada berkas [security.service.test.ts](../backend/src/test/security.service.test.ts). Seluruh skenario pengujian berhasil lulus:
 
 | No | Modul Uji | Skenario Pengujian | Ekspektasi | Hasil Aktual |
 | :-: | :--- | :--- | :--- | :-: |
