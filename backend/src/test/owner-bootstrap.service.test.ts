@@ -28,6 +28,13 @@ describe("bootstrapOwner", () => {
     expect(create).not.toHaveBeenCalled();
   });
 
+  it("creates an additional OWNER when explicitly allowed", async () => {
+    const { db, create } = createDb({ id: "old-owner" });
+
+    await expect(bootstrapOwner(db, { ...config, allowAdditionalOwner: true })).resolves.toBe(true);
+    expect(create).toHaveBeenCalledOnce();
+  });
+
   it("creates a hashed OWNER account when no owner exists", async () => {
     const { db, create } = createDb();
 
