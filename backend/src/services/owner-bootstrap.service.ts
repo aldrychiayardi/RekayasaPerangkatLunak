@@ -5,13 +5,15 @@ export interface OwnerBootstrapConfig {
   name?: string;
   email?: string;
   password?: string;
+  /** Buat OWNER tambahan walau OWNER sudah ada (pemulihan akses). */
+  allowAdditionalOwner?: boolean;
 }
 
 export async function bootstrapOwner(
   db: Pick<PrismaClient, "user">,
   config: OwnerBootstrapConfig
 ): Promise<boolean> {
-  const { name, email, password } = config;
+  const { name, email, password, allowAdditionalOwner } = config;
   const configuredValues = [name, email, password].filter((value) => value !== undefined);
   if (configuredValues.length === 0) {
     return false;
@@ -35,7 +37,7 @@ export async function bootstrapOwner(
     where: { role: "OWNER" },
     select: { id: true }
   });
-  if (existingOwner) {
+  if (existingOwner && !allowAdditionalOwner) {
     return false;
   }
 

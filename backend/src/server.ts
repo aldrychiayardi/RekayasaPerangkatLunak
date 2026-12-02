@@ -10,7 +10,8 @@ async function startServer(): Promise<void> {
   const ownerCreated = await bootstrapOwner(prisma, {
     name: process.env.OWNER_BOOTSTRAP_NAME,
     email: process.env.OWNER_BOOTSTRAP_EMAIL,
-    password: process.env.OWNER_BOOTSTRAP_PASSWORD
+    password: process.env.OWNER_BOOTSTRAP_PASSWORD,
+    allowAdditionalOwner: process.env.OWNER_BOOTSTRAP_ALLOW_ADDITIONAL === "true"
   });
   if (ownerCreated) {
     console.log("Initial OWNER account provisioned.");
